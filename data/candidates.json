@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T09:52:43.165178+00:00",
+  "updated_at": "2026-12-13T04:50:41.344440+00:00",
   "source": "DexScreener searches and pair data; GeckoTerminal new/trending BSC pools and limited identity cross-check; optional GoPlus",
-  "screened_bsc_profiles": 31,
+  "screened_bsc_profiles": 30,
   "candidates": [
     {
-      "name": "bInference",
-      "symbol": "BINF",
+      "name": "Agent ID",
+      "symbol": "AI",
       "chain": "bsc",
-      "contract": "0x9862d6478cb8098645815ff27f91efbc659f7777",
-      "pair": "0x25ee4fa4bff5363d47496e68377b1241e8e21a47",
+      "contract": "0x2a60aab19b182b5c4b47fffc066ada06ab27924f",
+      "pair": "0x6c3d8b927b8c38d5907ae64b17804871c97cef97",
       "identity_evidence": {
         "source": "DexScreener pair",
         "chain": "bsc",
@@ -16,31 +16,32 @@
         "pair_address_present": true,
         "independent_project_identity_verified": false
       },
-      "dex_url": "https://dexscreener.com/bsc/0x25ee4fa4bff5363d47496e68377b1241e8e21a47",
-      "liquidity_usd": 12985.35,
-      "volume_24h_usd": 3419.43,
-      "market_cap_usd": 23269.0,
-      "pair_age_days": 72.7,
-      "discovered_at": "2026-12-12T09:52:43.165178+00:00",
+      "dex_url": "https://dexscreener.com/bsc/0x6c3d8b927b8c38d5907ae64b17804871c97cef97",
+      "liquidity_usd": 586830.05,
+      "volume_24h_usd": 198728.07,
+      "market_cap_usd": 1231292.0,
+      "pair_age_days": 23.8,
+      "discovered_at": "2026-12-13T04:50:41.344440+00:00",
       "sectors": [
         "AI / DePIN"
       ],
       "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
       "discovery_source": "DexScreener search/profile",
-      "liquidity_to_market_cap": 0.5581,
-      "volume_to_liquidity": 0.2633,
+      "liquidity_to_market_cap": 0.4766,
+      "volume_to_liquidity": 0.3386,
       "security": {
         "source": "GoPlus",
-        "checked": false,
-        "missing_fields": [
-          "cannot_sell_all"
+        "checked": true,
+        "missing_fields": [],
+        "flags": [
+          "is_mintable",
+          "top10_wallets_over_60pct"
         ],
-        "flags": [],
         "sellability": "UNVERIFIED",
-        "top10_reported_wallets_pct": 52.95,
+        "top10_reported_wallets_pct": 69.4,
         "top10_is_beneficial_ownership": false,
         "lp_lock_status": "UNVERIFIED",
-        "status": "PARTIAL_CHECK"
+        "status": "FLAGS"
       },
       "project_verified": false,
       "lp_lock_verified": false,
@@ -85,11 +86,6 @@
     "pepe"
   ],
   "successful_scans": [
-    {
-      "at": "2026-11-16T19:32:04.517053+00:00",
-      "candidates": 6,
-      "screened": 36
-    },
     {
       "at": "2026-11-17T01:50:11.089729+00:00",
       "candidates": 4,
@@ -384,6 +380,11 @@
       "at": "2026-12-12T09:52:43.165178+00:00",
       "candidates": 1,
       "screened": 31
+    },
+    {
+      "at": "2026-12-13T04:50:41.344440+00:00",
+      "candidates": 1,
+      "screened": 30
     }
   ],
   "search_errors": [],
@@ -410,7 +411,7 @@
   },
   "dex_boost_leads": 0,
   "dex_boost_errors": [],
-  "geckoterminal_discovery_leads": 2,
+  "geckoterminal_discovery_leads": 1,
   "geckoterminal_discovery_errors": [],
   "coverage": "DexScreener thematic searches and promotional boosts plus GeckoTerminal BSC new/trending pools (may be unavailable). Pair data checked on DexScreener; not exhaustive",
   "note": "All candidates are unverified and SKIP. Boosts are paid promotion, not endorsement. GeckoTerminal indexing does not confirm project legitimacy. Screening can miss projects; no complete audit."
