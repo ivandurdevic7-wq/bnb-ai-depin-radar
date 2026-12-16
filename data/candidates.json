@@ -1,65 +1,8 @@
 {
-  "updated_at": "2026-12-16T08:46:50.463847+00:00",
+  "updated_at": "2026-12-16T21:20:53.735141+00:00",
   "source": "DexScreener searches and pair data; GeckoTerminal new/trending BSC pools and limited identity cross-check; optional GoPlus",
-  "screened_bsc_profiles": 29,
-  "candidates": [
-    {
-      "name": "bInference",
-      "symbol": "BINF",
-      "chain": "bsc",
-      "contract": "0x9862d6478cb8098645815ff27f91efbc659f7777",
-      "pair": "0x25ee4fa4bff5363d47496e68377b1241e8e21a47",
-      "identity_evidence": {
-        "source": "DexScreener pair",
-        "chain": "bsc",
-        "base_address_matches_contract": true,
-        "pair_address_present": true,
-        "independent_project_identity_verified": false
-      },
-      "dex_url": "https://dexscreener.com/bsc/0x25ee4fa4bff5363d47496e68377b1241e8e21a47",
-      "liquidity_usd": 11301.04,
-      "volume_24h_usd": 1478.57,
-      "market_cap_usd": 18522.0,
-      "pair_age_days": 76.6,
-      "discovered_at": "2026-12-16T08:46:50.463847+00:00",
-      "sectors": [
-        "AI / DePIN"
-      ],
-      "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
-      "discovery_source": "DexScreener search/profile",
-      "liquidity_to_market_cap": 0.6101,
-      "volume_to_liquidity": 0.1308,
-      "security": {
-        "source": "GoPlus",
-        "checked": false,
-        "missing_fields": [
-          "cannot_sell_all"
-        ],
-        "flags": [],
-        "sellability": "UNVERIFIED",
-        "top10_reported_wallets_pct": 55.42,
-        "top10_is_beneficial_ownership": false,
-        "lp_lock_status": "UNVERIFIED",
-        "status": "PARTIAL_CHECK"
-      },
-      "project_verified": false,
-      "lp_lock_verified": false,
-      "holders_verified": false,
-      "sellability_verified": false,
-      "unlock_verified": false,
-      "decision": "SKIP",
-      "reason": "Incomplete independent security/product verification",
-      "secondary_source": {
-        "provider": "GeckoTerminal",
-        "status": "MATCH",
-        "checked": true,
-        "address_match": true,
-        "name_match": true,
-        "symbol_match": true,
-        "project_verified": false
-      }
-    }
-  ],
+  "screened_bsc_profiles": 30,
+  "candidates": [],
   "search_terms": [
     "AI",
     "DePIN",
@@ -85,11 +28,6 @@
     "pepe"
   ],
   "successful_scans": [
-    {
-      "at": "2026-11-18T01:52:10.072264+00:00",
-      "candidates": 1,
-      "screened": 36
-    },
     {
       "at": "2026-11-18T07:50:28.389366+00:00",
       "candidates": 1,
@@ -384,6 +322,11 @@
       "at": "2026-12-16T08:46:50.463847+00:00",
       "candidates": 1,
       "screened": 29
+    },
+    {
+      "at": "2026-12-16T21:20:53.735141+00:00",
+      "candidates": 0,
+      "screened": 30
     }
   ],
   "search_errors": [],
@@ -396,7 +339,7 @@
     "Meme": 3
   },
   "sector_results_before_display_limit": {
-    "AI / DePIN": 1,
+    "AI / DePIN": 0,
     "DeFi": 0,
     "RWA": 0,
     "Gaming": 0,
@@ -404,7 +347,7 @@
     "Meme": 0
   },
   "source_yield": {
-    "DexScreener search/profile": 1,
+    "DexScreener search/profile": 0,
     "DexScreener boosted/promotional": 0,
     "GeckoTerminal": 0
   },
