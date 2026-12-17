@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T06:28:04.421304+00:00",
+  "updated_at": "2026-12-17T13:40:49.048674+00:00",
   "source": "DexScreener searches and pair data; GeckoTerminal new/trending BSC pools and limited identity cross-check; optional GoPlus",
-  "screened_bsc_profiles": 35,
+  "screened_bsc_profiles": 39,
   "candidates": [],
   "search_terms": [
     "AI",
@@ -28,11 +28,6 @@
     "pepe"
   ],
   "successful_scans": [
-    {
-      "at": "2026-11-18T13:47:45.400599+00:00",
-      "candidates": 3,
-      "screened": 45
-    },
     {
       "at": "2026-11-18T19:31:58.845097+00:00",
       "candidates": 3,
@@ -327,6 +322,11 @@
       "at": "2026-12-17T06:28:04.421304+00:00",
       "candidates": 0,
       "screened": 35
+    },
+    {
+      "at": "2026-12-17T13:40:49.048674+00:00",
+      "candidates": 0,
+      "screened": 39
     }
   ],
   "search_errors": [],
@@ -351,7 +351,7 @@
     "DexScreener boosted/promotional": 0,
     "GeckoTerminal": 0
   },
-  "dex_boost_leads": 0,
+  "dex_boost_leads": 1,
   "dex_boost_errors": [],
   "geckoterminal_discovery_leads": 0,
   "geckoterminal_discovery_errors": [],
