@@ -1,8 +1,119 @@
 {
-  "updated_at": "2026-12-20T21:52:13.448359+00:00",
+  "updated_at": "2026-12-21T06:08:20.417857+00:00",
   "source": "DexScreener searches and pair data; GeckoTerminal new/trending BSC pools and limited identity cross-check; optional GoPlus",
-  "screened_bsc_profiles": 42,
+  "screened_bsc_profiles": 32,
   "candidates": [
+    {
+      "name": "JAGENT",
+      "symbol": "JAGENT",
+      "chain": "bsc",
+      "contract": "0xcb478eeb24c01697756917ae97e732353175a8a9",
+      "pair": "0x13062d4e0416e8978722b2882a05af3e0c09a843",
+      "identity_evidence": {
+        "source": "DexScreener pair",
+        "chain": "bsc",
+        "base_address_matches_contract": true,
+        "pair_address_present": true,
+        "independent_project_identity_verified": false
+      },
+      "dex_url": "https://dexscreener.com/bsc/0x13062d4e0416e8978722b2882a05af3e0c09a843",
+      "liquidity_usd": 473007.02,
+      "volume_24h_usd": 63237.07,
+      "market_cap_usd": 1359879.0,
+      "pair_age_days": 25.7,
+      "discovered_at": "2026-12-21T06:08:20.417857+00:00",
+      "sectors": [
+        "AI / DePIN"
+      ],
+      "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
+      "discovery_source": "DexScreener search/profile",
+      "liquidity_to_market_cap": 0.3478,
+      "volume_to_liquidity": 0.1337,
+      "security": {
+        "source": "GoPlus",
+        "checked": true,
+        "missing_fields": [],
+        "flags": [
+          "is_blacklisted",
+          "is_mintable"
+        ],
+        "sellability": "UNVERIFIED",
+        "top10_reported_wallets_pct": 30.07,
+        "top10_is_beneficial_ownership": false,
+        "lp_lock_status": "UNVERIFIED",
+        "status": "FLAGS"
+      },
+      "project_verified": false,
+      "lp_lock_verified": false,
+      "holders_verified": false,
+      "sellability_verified": false,
+      "unlock_verified": false,
+      "decision": "SKIP",
+      "reason": "Incomplete independent security/product verification",
+      "secondary_source": {
+        "provider": "GeckoTerminal",
+        "status": "MATCH",
+        "checked": true,
+        "address_match": true,
+        "name_match": true,
+        "symbol_match": true,
+        "project_verified": false
+      }
+    },
+    {
+      "name": "computer vision",
+      "symbol": "VisionAI",
+      "chain": "bsc",
+      "contract": "0xa15278d86ec19f00d94cc8c49ea0fce7d43ec201",
+      "pair": "0xfb8741047df68155322b51248bf9b06487df76a7",
+      "identity_evidence": {
+        "source": "DexScreener pair",
+        "chain": "bsc",
+        "base_address_matches_contract": true,
+        "pair_address_present": true,
+        "independent_project_identity_verified": false
+      },
+      "dex_url": "https://dexscreener.com/bsc/0xfb8741047df68155322b51248bf9b06487df76a7",
+      "liquidity_usd": 10701.67,
+      "volume_24h_usd": 1135.54,
+      "market_cap_usd": 6048.0,
+      "pair_age_days": 0.0,
+      "discovered_at": "2026-12-21T06:08:20.417857+00:00",
+      "sectors": [
+        "AI / DePIN"
+      ],
+      "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
+      "discovery_source": "GeckoTerminal",
+      "liquidity_to_market_cap": 1.7695,
+      "volume_to_liquidity": 0.1061,
+      "security": {
+        "source": "GoPlus",
+        "checked": true,
+        "missing_fields": [],
+        "flags": [],
+        "sellability": "UNVERIFIED",
+        "top10_reported_wallets_pct": null,
+        "top10_is_beneficial_ownership": false,
+        "lp_lock_status": "UNVERIFIED",
+        "status": "CHECKED_FIELDS_ONLY"
+      },
+      "project_verified": false,
+      "lp_lock_verified": false,
+      "holders_verified": false,
+      "sellability_verified": false,
+      "unlock_verified": false,
+      "decision": "SKIP",
+      "reason": "Incomplete independent security/product verification",
+      "secondary_source": {
+        "provider": "GeckoTerminal",
+        "status": "MATCH",
+        "checked": true,
+        "address_match": true,
+        "name_match": true,
+        "symbol_match": true,
+        "project_verified": false
+      }
+    },
     {
       "name": "bInference",
       "symbol": "BINF",
@@ -17,18 +128,18 @@
         "independent_project_identity_verified": false
       },
       "dex_url": "https://dexscreener.com/bsc/0x25ee4fa4bff5363d47496e68377b1241e8e21a47",
-      "liquidity_usd": 13478.73,
-      "volume_24h_usd": 1557.15,
-      "market_cap_usd": 22811.0,
-      "pair_age_days": 81.2,
-      "discovered_at": "2026-12-20T21:52:13.448359+00:00",
+      "liquidity_usd": 13553.29,
+      "volume_24h_usd": 1559.98,
+      "market_cap_usd": 23038.0,
+      "pair_age_days": 81.5,
+      "discovered_at": "2026-12-21T06:08:20.417857+00:00",
       "sectors": [
         "AI / DePIN"
       ],
       "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
       "discovery_source": "DexScreener search/profile",
-      "liquidity_to_market_cap": 0.5909,
-      "volume_to_liquidity": 0.1155,
+      "liquidity_to_market_cap": 0.5883,
+      "volume_to_liquidity": 0.1151,
       "security": {
         "source": "GoPlus",
         "checked": false,
@@ -37,7 +148,7 @@
         ],
         "flags": [],
         "sellability": "UNVERIFIED",
-        "top10_reported_wallets_pct": 54.97,
+        "top10_reported_wallets_pct": 54.85,
         "top10_is_beneficial_ownership": false,
         "lp_lock_status": "UNVERIFIED",
         "status": "PARTIAL_CHECK"
@@ -85,11 +196,6 @@
     "pepe"
   ],
   "successful_scans": [
-    {
-      "at": "2026-11-21T07:45:12.617875+00:00",
-      "candidates": 2,
-      "screened": 51
-    },
     {
       "at": "2026-11-21T13:33:25.765619+00:00",
       "candidates": 3,
@@ -384,6 +490,11 @@
       "at": "2026-12-20T21:52:13.448359+00:00",
       "candidates": 1,
       "screened": 42
+    },
+    {
+      "at": "2026-12-21T06:08:20.417857+00:00",
+      "candidates": 3,
+      "screened": 32
     }
   ],
   "search_errors": [],
@@ -396,7 +507,7 @@
     "Meme": 3
   },
   "sector_results_before_display_limit": {
-    "AI / DePIN": 1,
+    "AI / DePIN": 3,
     "DeFi": 0,
     "RWA": 0,
     "Gaming": 0,
@@ -404,13 +515,13 @@
     "Meme": 0
   },
   "source_yield": {
-    "DexScreener search/profile": 1,
+    "DexScreener search/profile": 2,
     "DexScreener boosted/promotional": 0,
-    "GeckoTerminal": 0
+    "GeckoTerminal": 1
   },
   "dex_boost_leads": 0,
   "dex_boost_errors": [],
-  "geckoterminal_discovery_leads": 2,
+  "geckoterminal_discovery_leads": 1,
   "geckoterminal_discovery_errors": [],
   "coverage": "DexScreener thematic searches and promotional boosts plus GeckoTerminal BSC new/trending pools (may be unavailable). Pair data checked on DexScreener; not exhaustive",
   "note": "All candidates are unverified and SKIP. Boosts are paid promotion, not endorsement. GeckoTerminal indexing does not confirm project legitimacy. Screening can miss projects; no complete audit."
