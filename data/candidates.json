@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T06:23:21.875935+00:00",
+  "updated_at": "2026-12-27T13:51:52.407812+00:00",
   "source": "DexScreener searches and pair data; GeckoTerminal new/trending BSC pools and limited identity cross-check; optional GoPlus",
-  "screened_bsc_profiles": 36,
+  "screened_bsc_profiles": 29,
   "candidates": [
     {
-      "name": "PQAGENTS",
-      "symbol": "PQA",
+      "name": "Quantum Inu",
+      "symbol": "量子狗",
       "chain": "bsc",
-      "contract": "0x0dc7c94a5e0d912613682c10bb7183aecb137777",
-      "pair": "0x8374fc2b6e182bea715d4af2764d965dd7e9cad1",
+      "contract": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+      "pair": "0x750fd007636be8c09543d436810594047b38c28f",
       "identity_evidence": {
         "source": "DexScreener pair",
         "chain": "bsc",
@@ -16,26 +16,26 @@
         "pair_address_present": true,
         "independent_project_identity_verified": false
       },
-      "dex_url": "https://dexscreener.com/bsc/0x8374fc2b6e182bea715d4af2764d965dd7e9cad1",
-      "liquidity_usd": 28607.08,
-      "volume_24h_usd": 163541.35,
-      "market_cap_usd": 118515.0,
-      "pair_age_days": 2.6,
-      "discovered_at": "2026-12-27T06:23:21.875935+00:00",
+      "dex_url": "https://dexscreener.com/bsc/0x750fd007636be8c09543d436810594047b38c28f",
+      "liquidity_usd": 41346.14,
+      "volume_24h_usd": 2155824.04,
+      "market_cap_usd": 239436.0,
+      "pair_age_days": 0.3,
+      "discovered_at": "2026-12-27T13:51:52.407812+00:00",
       "sectors": [
-        "AI / DePIN"
+        "Meme"
       ],
       "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
       "discovery_source": "DexScreener search/profile",
-      "liquidity_to_market_cap": 0.2414,
-      "volume_to_liquidity": 5.7168,
+      "liquidity_to_market_cap": 0.1727,
+      "volume_to_liquidity": 52.1409,
       "security": {
         "source": "GoPlus",
         "checked": true,
         "missing_fields": [],
         "flags": [],
         "sellability": "UNVERIFIED",
-        "top10_reported_wallets_pct": 37.46,
+        "top10_reported_wallets_pct": null,
         "top10_is_beneficial_ownership": false,
         "lp_lock_status": "UNVERIFIED",
         "status": "CHECKED_FIELDS_ONLY"
@@ -83,11 +83,6 @@
     "pepe"
   ],
   "successful_scans": [
-    {
-      "at": "2026-11-26T17:15:12.354370+00:00",
-      "candidates": 4,
-      "screened": 44
-    },
     {
       "at": "2026-11-27T01:53:34.507664+00:00",
       "candidates": 5,
@@ -382,6 +377,11 @@
       "at": "2026-12-27T06:23:21.875935+00:00",
       "candidates": 1,
       "screened": 36
+    },
+    {
+      "at": "2026-12-27T13:51:52.407812+00:00",
+      "candidates": 1,
+      "screened": 29
     }
   ],
   "search_errors": [],
@@ -394,12 +394,12 @@
     "Meme": 3
   },
   "sector_results_before_display_limit": {
-    "AI / DePIN": 1,
+    "AI / DePIN": 0,
     "DeFi": 0,
     "RWA": 0,
     "Gaming": 0,
     "Infrastructure": 0,
-    "Meme": 0
+    "Meme": 1
   },
   "source_yield": {
     "DexScreener search/profile": 1,
@@ -408,7 +408,7 @@
   },
   "dex_boost_leads": 0,
   "dex_boost_errors": [],
-  "geckoterminal_discovery_leads": 3,
+  "geckoterminal_discovery_leads": 0,
   "geckoterminal_discovery_errors": [],
   "coverage": "DexScreener thematic searches and promotional boosts plus GeckoTerminal BSC new/trending pools (may be unavailable). Pair data checked on DexScreener; not exhaustive",
   "note": "All candidates are unverified and SKIP. Boosts are paid promotion, not endorsement. GeckoTerminal indexing does not confirm project legitimacy. Screening can miss projects; no complete audit."
