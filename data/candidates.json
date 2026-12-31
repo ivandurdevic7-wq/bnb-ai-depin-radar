@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T07:09:35.118400+00:00",
+  "updated_at": "2026-12-31T20:08:01.579971+00:00",
   "source": "DexScreener searches and pair data; GeckoTerminal new/trending BSC pools and limited identity cross-check; optional GoPlus",
-  "screened_bsc_profiles": 34,
+  "screened_bsc_profiles": 32,
   "candidates": [
     {
       "name": "Agent ID",
@@ -17,18 +17,18 @@
         "independent_project_identity_verified": false
       },
       "dex_url": "https://dexscreener.com/bsc/0x6c3d8b927b8c38d5907ae64b17804871c97cef97",
-      "liquidity_usd": 540399.2,
-      "volume_24h_usd": 203614.73,
-      "market_cap_usd": 958254.0,
-      "pair_age_days": 41.9,
-      "discovered_at": "2026-12-31T07:09:35.118400+00:00",
+      "liquidity_usd": 494302.99,
+      "volume_24h_usd": 225613.62,
+      "market_cap_usd": 824675.0,
+      "pair_age_days": 42.4,
+      "discovered_at": "2026-12-31T20:08:01.579971+00:00",
       "sectors": [
         "AI / DePIN"
       ],
       "sector_classification": "KEYWORD_HEURISTIC_UNVERIFIED",
       "discovery_source": "DexScreener search/profile",
-      "liquidity_to_market_cap": 0.5639,
-      "volume_to_liquidity": 0.3768,
+      "liquidity_to_market_cap": 0.5994,
+      "volume_to_liquidity": 0.4564,
       "security": {
         "source": "GoPlus",
         "checked": true,
@@ -38,7 +38,7 @@
           "top10_wallets_over_60pct"
         ],
         "sellability": "UNVERIFIED",
-        "top10_reported_wallets_pct": 72.83,
+        "top10_reported_wallets_pct": 73.63,
         "top10_is_beneficial_ownership": false,
         "lp_lock_status": "UNVERIFIED",
         "status": "FLAGS"
@@ -86,11 +86,6 @@
     "pepe"
   ],
   "successful_scans": [
-    {
-      "at": "2026-12-01T03:00:06.159599+00:00",
-      "candidates": 2,
-      "screened": 43
-    },
     {
       "at": "2026-12-02T03:24:18.276313+00:00",
       "candidates": 3,
@@ -385,6 +380,11 @@
       "at": "2026-12-31T07:09:35.118400+00:00",
       "candidates": 1,
       "screened": 34
+    },
+    {
+      "at": "2026-12-31T20:08:01.579971+00:00",
+      "candidates": 1,
+      "screened": 32
     }
   ],
   "search_errors": [],
